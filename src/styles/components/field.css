@@ -30,6 +30,7 @@
   &:hover,
   &:focus {
     color: var(--color-dark-2);
+    border-color: var(--color-dark-2);
   }
 
   &:focus {
@@ -42,7 +43,7 @@
       padding-right: calc(
         var(--fieldInputPaddingX) * 2 + var(--fieldSearchInputIconSize)
       );
-      background-color: url('../../icons/icon-search__black.svg');
+      background-image: url('../../icons/icon-search__black.svg');
       background-position: calc(100% - var(--fieldInputPaddingX)) 50%;
       background-size: var(--fieldSearchInputIconSize);
       background-repeat: no-repeat;
